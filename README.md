@@ -66,6 +66,8 @@
 
 ملاحظات:
 - [تعليق الأخ](https://www.linkedin.com/feed/update/urn:li:activity:7290266928550445056?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7290266928550445056%2C7290271146413846529%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287290271146413846529%2Curn%3Ali%3Aactivity%3A7290266928550445056%29).
+- [مشروع سند](https://sanad-islam.netlify.app/) بداية حسنة لأداة لرسم مشجرات لأسانيد الحديث
+- [مشروع تراجم](https://www.tarajem.org/) مشروع  يحاول إنشاء شبكة محدِّثين تطبيقًا [لنظرية البيان](https://ar.wikipedia.org/wiki/%D9%86%D8%B8%D8%B1%D9%8A%D8%A9_%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86) [graph theory](https://en.wikipedia.org/wiki/Graph_theory)
 
 #### 🔸 تحسين تفريغ الصوتيات والمرئيات الشرعية (مقترح من الأخ [محمد عادل](https://www.linkedin.com/in/eng-m-adel?lipi=urn%3Ali%3Apage%3Ad_flagship3_detail_base%3BYclbXI9ES9mOJ8FaDKagKA%3D%3D))
 
@@ -83,7 +85,7 @@
 ملاحظات:
 - [تعليق الأخ](https://www.linkedin.com/feed/update/urn:li:activity:7290266928550445056?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7290266928550445056%2C7290271146413846529%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287290271146413846529%2Curn%3Ali%3Aactivity%3A7290266928550445056%29).
 - يمكنك الاطلاع على مشروع [تحويل](https://github.com/ieasybooks/tahweel) في هذا السياق.
-- يُمكننا مشاركة البيانات التي تم تحويلها باستخدام Google Document AI في حال أردت اسختدامها في بناء نموذج جديد.
+- يُمكننا مشاركة البيانات التي تم تحويلها باستخدام Google Document AI في حال أردت استخدامها في بناء نموذج جديد.
 
 #### 🔸 أداة لاستخراج الفوائد والمعلومات الهامة من الكتب والمحاضرات (مقترح من الأخ [محمد عادل](https://www.linkedin.com/in/eng-m-adel?lipi=urn%3Ali%3Apage%3Ad_flagship3_detail_base%3BYclbXI9ES9mOJ8FaDKagKA%3D%3D))
 
